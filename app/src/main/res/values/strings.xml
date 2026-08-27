@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ParcialCM</string>
+    <string name="formulario_trabajador">Formulario Trabajador</string>
+    <string name="codigo_trabajador">Codigo</string>
+    <string name="nombre_trabajador">Nombre</string>
+    <string name="segundo_nombre_trabajador">Segundo Nombre</string>
+    <string name="apellido_paterno_trabajador">Apellido Paterno</string>
+    <string name="apellido_materno_trabajador">Apellido Materno</string>
+    <string name="edad_trabajador">Edad</string>
+    <string name="tiene_segundo_nombre">Segundo Nombre</string>
+    <string name="sexo_trabajador">Sexo</string>
+    <string name="area_trabajador">Area</string>
+    <string name="cargo_trabajador">Cargo</string>
+    <string name="elegir_cargo_trabajador">Elegir</string>
+</resources>

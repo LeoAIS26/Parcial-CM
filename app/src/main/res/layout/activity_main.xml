@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        tools:ignore="MissingConstraints">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        android:paddingBottom="48dp"
+        android:orientation="vertical"
+        >
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/formulario_trabajador"
+        android:textStyle="bold"
+        android:textSize="32sp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="1dp"
+        />
+
+        <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/codigo_trabajador"
+        android:textStyle="bold"
+        android:layout_marginVertical="1dp"
+         />
+
+        <EditText
+            android:id="@+id/et_codigo_trabajador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/nombre_trabajador"
+            android:textStyle="bold"
+            android:layout_marginVertical="1dp"
+            />
+
+        <EditText
+            android:id="@+id/et_nombre_trabajador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            />
+
+        <CheckBox
+            android:id="@+id/chk_segundo_nombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tiene_segundo_nombre"
+            android:buttonTint="@color/black"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/segundo_nombre_trabajador"
+            android:textStyle="bold"
+            android:layout_marginVertical="1dp"
+            />
+
+        <EditText
+            android:id="@+id/et_segundo_nombre_trabajador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName"
+            android:enabled="false"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/apellido_paterno_trabajador"
+            android:textStyle="bold"
+            android:layout_marginVertical="1dp"
+            />
+
+        <EditText
+            android:id="@+id/et_apellido_paterno_trabajador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/apellido_materno_trabajador"
+            android:textStyle="bold"
+            android:layout_marginVertical="1dp"
+            />
+
+        <EditText
+            android:id="@+id/et_apellido_materno_trabajador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/edad_trabajador"
+            android:textStyle="bold"
+            android:layout_marginVertical="1dp"
+            />
+
+        <EditText
+            android:id="@+id/et_edad_trabajador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/area_trabajador"
+            android:textStyle="bold"
+            android:layout_marginVertical="1dp"
+            />
+
+        <Spinner
+            android:id="@+id/sp_area_trabajador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            />
+
+        <TextView
+            android:id="@+id/tv_cargo_trabajador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cargo Trabajador"
+            android:textStyle="bold"
+            android:layout_marginVertical="1dp"
+            android:visibility="visible"
+            />
+
+        <TableLayout
+            android:id="@+id/tb_cargo_trabajador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="visible"
+            android:layout_marginBottom="12dp"
+            >
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                >
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/cargo_trabajador"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:layout_marginEnd="128dp"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/elegir_cargo_trabajador"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    />
+            </TableRow>
+        </TableLayout>
+
+        <Button
+            android:id="@+id/btn_registrar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/black"
+            android:text="Registrar"
+            />
+
+    </LinearLayout>
+
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
